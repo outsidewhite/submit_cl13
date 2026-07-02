@@ -1,0 +1,48 @@
+/* 画像の上に文字を重ねるため、親要素を配置の基準にします。 */
+.box {
+  position: relative;
+  width: 960px;
+  height: 534px;
+}
+
+/* 背景になる画像を置きます。 */
+.background {
+  width: 960px;
+  height: 534px;
+}
+
+/* 文字を画像の左上に重ねて、読みやすい色と影を付けます。 */
+.message {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  margin: 0;
+  color: rgb(255, 70, 70);
+  font-size: 20px;
+  font-weight: bold;
+  background-color: rgba(240, 240, 240, 0.3);
+}
+
+/* 蝶の共通の大きさを決めます。 */
+.butterfly {
+  position: absolute;
+  width: 80px;
+}
+
+/* 1匹目の蝶を左上寄りに置きます。 */
+.butterfly1 {
+  left: 260px;
+  top: 120px;
+}
+
+/* 2匹目の蝶を右上寄りに置きます。 */
+.butterfly2 {
+  left: 650px;
+  top: 90px;
+}
+
+/* 3匹目の蝶を右下寄りに置きます。 */
+.butterfly3 {
+  left: 520px;
+  top: 300px;
+}
