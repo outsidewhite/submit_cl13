@@ -5,10 +5,23 @@
   height: 534px;
 }
 
-/* 背景になる画像を置きます。 */
-.background {
+/* 各画像を重ねるため、親要素内で絶対配置にします。 */
+#background,
+#front {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 960px;
   height: 534px;
+}
+
+#background {
+  z-index: 0;
+}
+
+#front {
+  z-index: 2;
+  pointer-events: none;
 }
 
 /* 文字を画像の左上に重ねて、読みやすい色と影を付けます。 */
@@ -21,28 +34,25 @@
   font-size: 20px;
   font-weight: bold;
   background-color: rgba(240, 240, 240, 0.3);
+  z-index: 3;
 }
 
 /* 蝶の共通の大きさを決めます。 */
 .butterfly {
   position: absolute;
-  width: 80px;
+  width: 70px;
+  z-index: 3;
 }
 
-/* 1匹目の蝶を左上寄りに置きます。 */
-.butterfly1 {
-  left: 260px;
-  top: 120px;
+/* fooの共通の大きさを決めます。 */
+.foo {
+  position: absolute;
+  width: 40px;
+  z-index: 1;
+  transition: left 0.4s ease, top 0.4s ease;
 }
 
-/* 2匹目の蝶を右上寄りに置きます。 */
-.butterfly2 {
-  left: 650px;
-  top: 90px;
-}
-
-/* 3匹目の蝶を右下寄りに置きます。 */
-.butterfly3 {
-  left: 520px;
-  top: 300px;
+/* 蝶の共通の大きさを決めます。 */
+.butterfly {
+  transition: left 0.4s ease, top 0.4s ease;
 }
